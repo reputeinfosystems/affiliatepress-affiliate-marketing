@@ -1141,30 +1141,40 @@ if (! class_exists('affiliatepress_affiliate_panel') ) {
 
                 if($affiliatepress_user_img_url_comapre != $affiliatepress_edit_profile_image_url ){
 
+                    $affiliatepress_tmp_image_path             = AFFILIATEPRESS_TMP_IMAGES_DIR . '/' . $affiliatepress_user_img_url_comapre;
+
                     $affiliatepress_upload_dir                 = AFFILIATEPRESS_UPLOAD_DIR . '/';
                     $affiliatepress_new_file_name              = current_time('timestamp') . '_' . $affiliatepress_user_img_name;
                     $affiliatepress_upload_path                = $affiliatepress_upload_dir . $affiliatepress_new_file_name;
 
-                    $affiliatepress_upload_res = new affiliatepress_fileupload_class( $affiliatepress_user_img_url, true );
+                    $affiliatepress_upload_res = new affiliatepress_fileupload_class( $affiliatepress_tmp_image_path, true );
                     $affiliatepress_upload_res->affiliatepress_check_nonce        = true;
                     $affiliatepress_upload_res->affiliatepress_nonce_data         = isset($_REQUEST['_wpnonce']) ? sanitize_text_field(wp_unslash($_REQUEST['_wpnonce'])) : '';
                     $affiliatepress_upload_res->affiliatepress_nonce_action       = 'ap_wp_nonce';
+                    $affiliatepress_upload_res->affiliatepress_copy_file          = true;
                     $affiliatepress_upload_res->affiliatepress_check_only_image   = true;
-                    $affiliatepress_upload_res->affiliatepress_check_specific_ext = false;
-                    $affiliatepress_upload_res->affiliatepress_allowed_ext        = array();
-                    $affiliatepress_upload_response = $affiliatepress_upload_res->affiliatepress_process_upload( $affiliatepress_upload_path );                            
-                    if( true == $affiliatepress_upload_response ){
+                    $affiliatepress_upload_res->affiliatepress_check_specific_ext = true;
+                    $affiliatepress_upload_res->affiliatepress_allowed_ext        = array('jpg','jpeg','png','webp');
 
-                        $affiliatepress_user_image_new_url   =  $affiliatepress_new_file_name;
-                        $affiliatepress_field_update['ap_affiliates_user_avatar'] = $affiliatepress_user_image_new_url;
+                    $affiliatepress_check_file = wp_check_filetype_and_ext( $affiliatepress_upload_path, $affiliatepress_new_file_name );
+                    
+                    if( file_exists( $affiliatepress_tmp_image_path ) && !empty( $affiliatepress_check_file['ext'] ) ){
 
-                        if( file_exists( AFFILIATEPRESS_TMP_IMAGES_DIR . '/' . basename($affiliatepress_user_img_url_comapre) ) ){
-                            wp_delete_file(AFFILIATEPRESS_TMP_IMAGES_DIR . '/' . basename($affiliatepress_user_img_url_comapre));// phpcs:ignore
-                        }
-                        if (! empty($affiliatepress_edit_profile_image_url) ) {
-                            // Remove old image and upload new image                                    
-                            if( file_exists( AFFILIATEPRESS_UPLOAD_DIR . '/' . basename($affiliatepress_edit_profile_image_url) ) ){   
-                                wp_delete_file(AFFILIATEPRESS_UPLOAD_DIR . '/' . basename($affiliatepress_edit_profile_image_url));// phpcs:ignore
+                        $affiliatepress_upload_response = $affiliatepress_upload_res->affiliatepress_process_upload( $affiliatepress_upload_path );  
+                        
+                        if( true == $affiliatepress_upload_response ){
+
+                            $affiliatepress_user_image_new_url   =  $affiliatepress_new_file_name;
+                            $affiliatepress_field_update['ap_affiliates_user_avatar'] = $affiliatepress_user_image_new_url;
+
+                            if( file_exists( AFFILIATEPRESS_TMP_IMAGES_DIR . '/' . basename($affiliatepress_user_img_url_comapre) ) ){
+                                wp_delete_file(AFFILIATEPRESS_TMP_IMAGES_DIR . '/' . basename($affiliatepress_user_img_url_comapre));// phpcs:ignore
+                            }
+                            if (! empty($affiliatepress_edit_profile_image_url) ) {
+                                // Remove old image and upload new image                                    
+                                if( file_exists( AFFILIATEPRESS_UPLOAD_DIR . '/' . basename($affiliatepress_edit_profile_image_url) ) ){   
+                                    wp_delete_file(AFFILIATEPRESS_UPLOAD_DIR . '/' . basename($affiliatepress_edit_profile_image_url));// phpcs:ignore
+                                }
                             }
                         }
                     }

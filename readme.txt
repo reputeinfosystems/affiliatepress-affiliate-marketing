@@ -3,11 +3,13 @@ Contributors: reputeinfosystems
 Tags: Affiliate, Affiliates, Affiliate marketing, Affiliate program, Affiliate management
 Donate link: https://www.affiliatepressplugin.com/
 Requires at least: 5.3.0
-Tested up to: 7.1.4
+Tested up to: 7.1.5
 Requires PHP: 7.0
-Stable tag: 3.8
+Stable tag: 3.9
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
+
+Create and manage affiliate programs in WordPress. Track affiliate links, referrals and commissions, and pay your affiliates with ease.
 
 == Description ==
 
@@ -128,6 +130,9 @@ Please follow the steps for installation:
 1. AffiliatePress – WordPress Affiliate Plugin
 
 == Changelog ==
+
+= 3.9 =
+* Minor bug fixes and improvements.
 
 = 3.8 =
 * Minor bug fixes.

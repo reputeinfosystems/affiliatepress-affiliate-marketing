@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: AffiliatePress - Affiliate Marketing v3.8\n"
+"Project-Id-Version: AffiliatePress - Affiliate Marketing v3.9\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-11-05 13:45:38+0000\n"
+"PO-Revision-Date: 2026-11-19 06:47:09+0000\n"
 "Last-Translator: admin <testrepute@gmail.com>\n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -48,7 +48,7 @@ msgstr "Неактивно"
 #: core/classes/class.affiliatepress_commissions.php:2067
 #: core/classes/class.affiliatepress_global_options.php:415
 #: core/classes/class.affiliatepress_global_options.php:454
-#: core/classes/class.affiliatepress_settings.php:2260
+#: core/classes/class.affiliatepress_settings.php:2272
 #@ affiliatepress-affiliate-marketing
 msgid "Pending"
 msgstr "Ожидание"
@@ -121,13 +121,13 @@ msgstr "Извините! У вас недостаточно прав для в�
 #: core/classes/class.affiliatepress_payout.php:1640
 #: core/classes/class.affiliatepress_settings.php:115
 #: core/classes/class.affiliatepress_settings.php:214
-#: core/classes/class.affiliatepress_settings.php:349
-#: core/classes/class.affiliatepress_settings.php:629
-#: core/classes/class.affiliatepress_settings.php:823
-#: core/classes/class.affiliatepress_settings.php:886
-#: core/classes/class.affiliatepress_settings.php:2796
-#: core/classes/class.affiliatepress_settings.php:2901
-#: core/classes/class.affiliatepress_settings.php:3776
+#: core/classes/class.affiliatepress_settings.php:357
+#: core/classes/class.affiliatepress_settings.php:641
+#: core/classes/class.affiliatepress_settings.php:835
+#: core/classes/class.affiliatepress_settings.php:898
+#: core/classes/class.affiliatepress_settings.php:2808
+#: core/classes/class.affiliatepress_settings.php:2913
+#: core/classes/class.affiliatepress_settings.php:3788
 #: core/classes/class.affiliatepress_visits.php:108
 #: core/classes/class.affiliatepress_wizard.php:234
 #: core/classes/class.affiliatepress_wizard.php:385
@@ -140,12 +140,12 @@ msgstr "Извините! У вас недостаточно прав для в�
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:930
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:983
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1051
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1214
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1290
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1424
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1576
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2095
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2210
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1222
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1298
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1432
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1584
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2103
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2218
 #: core/classes/frontend/class.affiliatepress_affiliate_register.php:96
 #: core/classes/intergration/class.affiliatepress_edd.php:217
 #: core/classes/intergration/class.affiliatepress_memberpress.php:222
@@ -158,32 +158,32 @@ msgid "Sorry, Your request can not be processed due to security reason."
 msgstr "Извините, ваш запрос не может быть обработан по соображениям безопасности."
 
 #: core/classes/class.affiliatepress.php:2468
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4794
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4802
 #@ affiliatepress-affiliate-marketing
 msgid "Last Week"
 msgstr "Последняя неделя"
 
 #: core/classes/class.affiliatepress.php:2474
-#: core/classes/class.affiliatepress_settings.php:2654
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4800
+#: core/classes/class.affiliatepress_settings.php:2666
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4808
 #@ affiliatepress-affiliate-marketing
 msgid "Last Month"
 msgstr "Последний месяц"
 
 #: core/classes/class.affiliatepress.php:2492
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4818
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4826
 #@ affiliatepress-affiliate-marketing
 msgid "3 Months"
 msgstr "3 месяца"
 
 #: core/classes/class.affiliatepress.php:2499
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4825
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4833
 #@ affiliatepress-affiliate-marketing
 msgid "6 Months"
 msgstr "6 месяцев"
 
 #: core/classes/class.affiliatepress.php:2505
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4831
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4839
 #@ affiliatepress-affiliate-marketing
 msgid "Last Year"
 msgstr "Последний год"
@@ -758,45 +758,45 @@ msgstr "Партнерская комиссия одобрена"
 #: core/classes/class.affiliatepress_settings.php:194
 #: core/classes/class.affiliatepress_settings.php:203
 #: core/classes/class.affiliatepress_settings.php:213
-#: core/classes/class.affiliatepress_settings.php:319
-#: core/classes/class.affiliatepress_settings.php:329
-#: core/classes/class.affiliatepress_settings.php:338
-#: core/classes/class.affiliatepress_settings.php:348
-#: core/classes/class.affiliatepress_settings.php:599
-#: core/classes/class.affiliatepress_settings.php:609
-#: core/classes/class.affiliatepress_settings.php:618
-#: core/classes/class.affiliatepress_settings.php:628
-#: core/classes/class.affiliatepress_settings.php:797
-#: core/classes/class.affiliatepress_settings.php:803
-#: core/classes/class.affiliatepress_settings.php:812
-#: core/classes/class.affiliatepress_settings.php:822
-#: core/classes/class.affiliatepress_settings.php:860
-#: core/classes/class.affiliatepress_settings.php:866
-#: core/classes/class.affiliatepress_settings.php:875
-#: core/classes/class.affiliatepress_settings.php:885
-#: core/classes/class.affiliatepress_settings.php:912
-#: core/classes/class.affiliatepress_settings.php:2769
-#: core/classes/class.affiliatepress_settings.php:2776
-#: core/classes/class.affiliatepress_settings.php:2785
-#: core/classes/class.affiliatepress_settings.php:2795
-#: core/classes/class.affiliatepress_settings.php:2873
-#: core/classes/class.affiliatepress_settings.php:2880
-#: core/classes/class.affiliatepress_settings.php:2890
-#: core/classes/class.affiliatepress_settings.php:2900
-#: core/classes/class.affiliatepress_settings.php:3190
-#: core/classes/class.affiliatepress_settings.php:3269
-#: core/classes/class.affiliatepress_settings.php:3296
-#: core/classes/class.affiliatepress_settings.php:3333
-#: core/classes/class.affiliatepress_settings.php:3491
-#: core/classes/class.affiliatepress_settings.php:3539
-#: core/classes/class.affiliatepress_settings.php:3697
-#: core/classes/class.affiliatepress_settings.php:3704
-#: core/classes/class.affiliatepress_settings.php:3713
-#: core/classes/class.affiliatepress_settings.php:3749
-#: core/classes/class.affiliatepress_settings.php:3756
-#: core/classes/class.affiliatepress_settings.php:3765
-#: core/classes/class.affiliatepress_settings.php:3775
-#: core/classes/class.affiliatepress_settings.php:3798
+#: core/classes/class.affiliatepress_settings.php:327
+#: core/classes/class.affiliatepress_settings.php:337
+#: core/classes/class.affiliatepress_settings.php:346
+#: core/classes/class.affiliatepress_settings.php:356
+#: core/classes/class.affiliatepress_settings.php:611
+#: core/classes/class.affiliatepress_settings.php:621
+#: core/classes/class.affiliatepress_settings.php:630
+#: core/classes/class.affiliatepress_settings.php:640
+#: core/classes/class.affiliatepress_settings.php:809
+#: core/classes/class.affiliatepress_settings.php:815
+#: core/classes/class.affiliatepress_settings.php:824
+#: core/classes/class.affiliatepress_settings.php:834
+#: core/classes/class.affiliatepress_settings.php:872
+#: core/classes/class.affiliatepress_settings.php:878
+#: core/classes/class.affiliatepress_settings.php:887
+#: core/classes/class.affiliatepress_settings.php:897
+#: core/classes/class.affiliatepress_settings.php:924
+#: core/classes/class.affiliatepress_settings.php:2781
+#: core/classes/class.affiliatepress_settings.php:2788
+#: core/classes/class.affiliatepress_settings.php:2797
+#: core/classes/class.affiliatepress_settings.php:2807
+#: core/classes/class.affiliatepress_settings.php:2885
+#: core/classes/class.affiliatepress_settings.php:2892
+#: core/classes/class.affiliatepress_settings.php:2902
+#: core/classes/class.affiliatepress_settings.php:2912
+#: core/classes/class.affiliatepress_settings.php:3202
+#: core/classes/class.affiliatepress_settings.php:3281
+#: core/classes/class.affiliatepress_settings.php:3308
+#: core/classes/class.affiliatepress_settings.php:3345
+#: core/classes/class.affiliatepress_settings.php:3503
+#: core/classes/class.affiliatepress_settings.php:3551
+#: core/classes/class.affiliatepress_settings.php:3709
+#: core/classes/class.affiliatepress_settings.php:3716
+#: core/classes/class.affiliatepress_settings.php:3725
+#: core/classes/class.affiliatepress_settings.php:3761
+#: core/classes/class.affiliatepress_settings.php:3768
+#: core/classes/class.affiliatepress_settings.php:3777
+#: core/classes/class.affiliatepress_settings.php:3787
+#: core/classes/class.affiliatepress_settings.php:3810
 #: core/classes/class.affiliatepress_tracking.php:413
 #: core/classes/class.affiliatepress_visits.php:81
 #: core/classes/class.affiliatepress_visits.php:88
@@ -839,28 +839,28 @@ msgstr "Партнерская комиссия одобрена"
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1046
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1050
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1058
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1209
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1213
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1217
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1221
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1285
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1289
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1229
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1293
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1297
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1419
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1423
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1305
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1427
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1431
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1571
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1575
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1439
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1579
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1583
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2089
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2119
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2204
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2891
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2940
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:3391
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:3918
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:3939
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:3950
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4066
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1591
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2097
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2127
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2212
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2899
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2948
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:3399
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:3926
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:3947
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:3958
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4074
 #: core/classes/frontend/class.affiliatepress_affiliate_register.php:89
 #: core/classes/frontend/class.affiliatepress_affiliate_register.php:95
 #: core/classes/frontend/class.affiliatepress_affiliate_register.php:103
@@ -977,23 +977,23 @@ msgstr "Ошибка"
 #: core/classes/class.affiliatepress_payout.php:2309
 #: core/classes/class.affiliatepress_payout.php:2431
 #: core/classes/class.affiliatepress_settings.php:188
-#: core/classes/class.affiliatepress_settings.php:320
-#: core/classes/class.affiliatepress_settings.php:600
-#: core/classes/class.affiliatepress_settings.php:798
-#: core/classes/class.affiliatepress_settings.php:861
-#: core/classes/class.affiliatepress_settings.php:3191
-#: core/classes/class.affiliatepress_settings.php:3270
-#: core/classes/class.affiliatepress_settings.php:3297
-#: core/classes/class.affiliatepress_settings.php:3334
-#: core/classes/class.affiliatepress_settings.php:3492
-#: core/classes/class.affiliatepress_settings.php:3540
+#: core/classes/class.affiliatepress_settings.php:328
+#: core/classes/class.affiliatepress_settings.php:612
+#: core/classes/class.affiliatepress_settings.php:810
+#: core/classes/class.affiliatepress_settings.php:873
+#: core/classes/class.affiliatepress_settings.php:3203
+#: core/classes/class.affiliatepress_settings.php:3282
+#: core/classes/class.affiliatepress_settings.php:3309
+#: core/classes/class.affiliatepress_settings.php:3346
+#: core/classes/class.affiliatepress_settings.php:3504
+#: core/classes/class.affiliatepress_settings.php:3552
 #: core/classes/class.affiliatepress_visits.php:342
 #: core/classes/class.affiliatepress_visits.php:440
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:89
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2892
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2941
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:3392
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4067
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2900
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2949
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:3400
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4075
 #@ affiliatepress-affiliate-marketing
 msgid "Something went wrong.."
 msgstr "Что-то пошло не так.."
@@ -1057,14 +1057,14 @@ msgstr "Что-то пошло не так.."
 #: core/classes/class.affiliatepress_payout.php:1618
 #: core/classes/class.affiliatepress_settings.php:90
 #: core/classes/class.affiliatepress_settings.php:192
-#: core/classes/class.affiliatepress_settings.php:327
-#: core/classes/class.affiliatepress_settings.php:607
-#: core/classes/class.affiliatepress_settings.php:801
-#: core/classes/class.affiliatepress_settings.php:864
-#: core/classes/class.affiliatepress_settings.php:2774
-#: core/classes/class.affiliatepress_settings.php:2878
-#: core/classes/class.affiliatepress_settings.php:3702
-#: core/classes/class.affiliatepress_settings.php:3754
+#: core/classes/class.affiliatepress_settings.php:335
+#: core/classes/class.affiliatepress_settings.php:619
+#: core/classes/class.affiliatepress_settings.php:813
+#: core/classes/class.affiliatepress_settings.php:876
+#: core/classes/class.affiliatepress_settings.php:2786
+#: core/classes/class.affiliatepress_settings.php:2890
+#: core/classes/class.affiliatepress_settings.php:3714
+#: core/classes/class.affiliatepress_settings.php:3766
 #: core/classes/class.affiliatepress_visits.php:86
 #@ affiliatepress-affiliate-marketing
 msgid "Sorry. Something went wrong while processing the request"
@@ -1125,24 +1125,24 @@ msgstr "Извините. Что-то пошло не так при обрабо
 #: core/classes/class.affiliatepress_settings.php:235
 #: core/classes/class.affiliatepress_settings.php:242
 #: core/classes/class.affiliatepress_settings.php:249
-#: core/classes/class.affiliatepress_settings.php:413
-#: core/classes/class.affiliatepress_settings.php:466
-#: core/classes/class.affiliatepress_settings.php:519
-#: core/classes/class.affiliatepress_settings.php:572
-#: core/classes/class.affiliatepress_settings.php:919
-#: core/classes/class.affiliatepress_settings.php:2853
-#: core/classes/class.affiliatepress_settings.php:2941
-#: core/classes/class.affiliatepress_settings.php:3730
-#: core/classes/class.affiliatepress_settings.php:3793
+#: core/classes/class.affiliatepress_settings.php:421
+#: core/classes/class.affiliatepress_settings.php:474
+#: core/classes/class.affiliatepress_settings.php:527
+#: core/classes/class.affiliatepress_settings.php:580
+#: core/classes/class.affiliatepress_settings.php:931
+#: core/classes/class.affiliatepress_settings.php:2865
+#: core/classes/class.affiliatepress_settings.php:2953
+#: core/classes/class.affiliatepress_settings.php:3742
+#: core/classes/class.affiliatepress_settings.php:3805
 #: core/classes/class.affiliatepress_wizard.php:360
 #: core/classes/class.affiliatepress_wizard.php:403
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:95
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:214
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:817
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:951
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2143
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2219
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2645
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2151
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2227
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2653
 #: core/classes/frontend/class.affiliatepress_affiliate_register.php:320
 #: core/classes/frontend/class.affiliatepress_creative_shortcode.php:39
 #@ affiliatepress-affiliate-marketing
@@ -1475,10 +1475,10 @@ msgstr "Статус партнеров был успешно обновлен."
 #: core/classes/class.affiliatepress_payout.php:1737
 #: core/classes/class.affiliatepress_settings.php:86
 #: core/classes/class.affiliatepress_settings.php:111
-#: core/classes/class.affiliatepress_settings.php:2770
-#: core/classes/class.affiliatepress_settings.php:2874
-#: core/classes/class.affiliatepress_settings.php:3698
-#: core/classes/class.affiliatepress_settings.php:3750
+#: core/classes/class.affiliatepress_settings.php:2782
+#: core/classes/class.affiliatepress_settings.php:2886
+#: core/classes/class.affiliatepress_settings.php:3710
+#: core/classes/class.affiliatepress_settings.php:3762
 #: core/classes/class.affiliatepress_visits.php:82
 #: core/classes/class.affiliatepress_visits.php:217
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:408
@@ -1488,13 +1488,13 @@ msgstr "Статус партнеров был успешно обновлен."
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:926
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:979
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1047
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1210
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1262
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1286
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1393
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1420
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1512
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1689
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1218
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1270
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1294
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1401
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1428
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1520
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1697
 #@ affiliatepress-affiliate-marketing
 msgid "Something Wrong"
 msgstr "Что-то не так"
@@ -1510,11 +1510,11 @@ msgstr "Что-то не так"
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:905
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:906
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1026
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1188
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1261
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1392
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1511
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1688
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1196
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1269
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1400
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1519
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1696
 #@ affiliatepress-affiliate-marketing
 msgid "success"
 msgstr "успех"
@@ -1590,7 +1590,7 @@ msgid "Link copied successfully."
 msgstr "Ссылка успешно скопирована."
 
 #: core/classes/class.affiliatepress_affiliates.php:2305
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:3919
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:3927
 #@ affiliatepress-affiliate-marketing
 msgid "Multiple files not allowed"
 msgstr "Не допускается загрузка нескольких файлов"
@@ -1833,7 +1833,7 @@ msgid "The file could not be uploaded due to security reason as it contains mali
 msgstr "Файл не удалось загрузить из-за соображений безопасности, так как он содержит вредоносный код"
 
 #: core/classes/class.affiliatepress_global_options.php:381
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1669
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1677
 #: core/classes/intergration/class.affiliatepress_arforms.php:123
 #: core/classes/intergration/class.affiliatepress_wp_forms.php:155
 #@ affiliatepress-affiliate-marketing
@@ -1841,7 +1841,7 @@ msgid "Sale"
 msgstr "Продажа"
 
 #: core/classes/class.affiliatepress_global_options.php:385
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1667
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1675
 #@ affiliatepress-affiliate-marketing
 msgid "Subscription"
 msgstr "Подписка"
@@ -1934,256 +1934,256 @@ msgstr "Сведения об уведомлениях по электронно
 msgid "Debug Logs Cleared Successfully."
 msgstr "Журналы отладки успешно очищены."
 
-#: core/classes/class.affiliatepress_settings.php:414
-#: core/classes/class.affiliatepress_settings.php:467
-#: core/classes/class.affiliatepress_settings.php:520
-#: core/classes/class.affiliatepress_settings.php:573
+#: core/classes/class.affiliatepress_settings.php:422
+#: core/classes/class.affiliatepress_settings.php:475
+#: core/classes/class.affiliatepress_settings.php:528
+#: core/classes/class.affiliatepress_settings.php:581
 #@ affiliatepress-affiliate-marketing
 msgid "log download successfully"
 msgstr "log загружен успешно"
 
-#: core/classes/class.affiliatepress_settings.php:904
+#: core/classes/class.affiliatepress_settings.php:916
 #@ affiliatepress-affiliate-marketing
 msgid " Test AffiliatePress WordPress default mail"
 msgstr "Test AffiliatePress WordPress mail default"
 
-#: core/classes/class.affiliatepress_settings.php:1003
+#: core/classes/class.affiliatepress_settings.php:1015
 #@ affiliatepress-affiliate-marketing
 msgid "Please select default status"
 msgstr "Пожалуйста, выберите статус по умолчанию"
 
-#: core/classes/class.affiliatepress_settings.php:1010
+#: core/classes/class.affiliatepress_settings.php:1022
 #@ affiliatepress-affiliate-marketing
 msgid "Please add tracking cookie days."
 msgstr "Пожалуйста, добавьте отслеживание дней cookie."
 
-#: core/classes/class.affiliatepress_settings.php:1024
+#: core/classes/class.affiliatepress_settings.php:1036
 #@ affiliatepress-affiliate-marketing
 msgid "Please add affiliate url parameter."
 msgstr "Пожалуйста, добавьте параметр URL партнера."
 
-#: core/classes/class.affiliatepress_settings.php:1043
+#: core/classes/class.affiliatepress_settings.php:1055
 #@ affiliatepress-affiliate-marketing
 msgid "Please select affiliate account page."
 msgstr "Пожалуйста, выберите страницу партнерского аккаунта."
 
-#: core/classes/class.affiliatepress_settings.php:1050
+#: core/classes/class.affiliatepress_settings.php:1062
 #@ affiliatepress-affiliate-marketing
 msgid "Please select affiliate registration page."
 msgstr "Пожалуйста, выберите страницу регистрации партнера."
 
-#: core/classes/class.affiliatepress_settings.php:1057
+#: core/classes/class.affiliatepress_settings.php:1069
 #@ affiliatepress-affiliate-marketing
 msgid "Please select reset password page."
 msgstr "Пожалуйста, выберите страницу сброса пароля."
 
-#: core/classes/class.affiliatepress_settings.php:1064
+#: core/classes/class.affiliatepress_settings.php:1076
 #@ affiliatepress-affiliate-marketing
 msgid "Please select terms and conditions page."
 msgstr "Пожалуйста, выберите страницу положений и условий."
 
-#: core/classes/class.affiliatepress_settings.php:2204
+#: core/classes/class.affiliatepress_settings.php:2216
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter commission rate"
 msgstr "Введите комиссионную ставку"
 
-#: core/classes/class.affiliatepress_settings.php:2211
+#: core/classes/class.affiliatepress_settings.php:2223
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter refund grace period"
 msgstr "Введите льготный период возврата"
 
-#: core/classes/class.affiliatepress_settings.php:2218
+#: core/classes/class.affiliatepress_settings.php:2230
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter minimum payment amount"
 msgstr "Введите минимальную сумму платежа"
 
-#: core/classes/class.affiliatepress_settings.php:2225
+#: core/classes/class.affiliatepress_settings.php:2237
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter commission cooling period days"
 msgstr "Введите период охлаждения комиссии в днях"
 
-#: core/classes/class.affiliatepress_settings.php:2232
+#: core/classes/class.affiliatepress_settings.php:2244
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter day of billing cycle"
 msgstr "Введите день платежного цикла"
 
-#: core/classes/class.affiliatepress_settings.php:2284
+#: core/classes/class.affiliatepress_settings.php:2296
 #@ affiliatepress-affiliate-marketing
 msgid "SSL"
 msgstr "SSL"
 
-#: core/classes/class.affiliatepress_settings.php:2288
+#: core/classes/class.affiliatepress_settings.php:2300
 #@ affiliatepress-affiliate-marketing
 msgid "TLS"
 msgstr "TLS"
 
-#: core/classes/class.affiliatepress_settings.php:2292
+#: core/classes/class.affiliatepress_settings.php:2304
 #@ affiliatepress-affiliate-marketing
 msgid "Disabled"
 msgstr "Отключено"
 
-#: core/classes/class.affiliatepress_settings.php:2298
+#: core/classes/class.affiliatepress_settings.php:2310
 #@ affiliatepress-affiliate-marketing
 msgid "Before value"
 msgstr "Перед значением"
 
-#: core/classes/class.affiliatepress_settings.php:2310
+#: core/classes/class.affiliatepress_settings.php:2322
 #@ affiliatepress-affiliate-marketing
 msgid "After value"
 msgstr "После значения"
 
-#: core/classes/class.affiliatepress_settings.php:2324
+#: core/classes/class.affiliatepress_settings.php:2336
 #@ affiliatepress-affiliate-marketing
 msgid "Comma-Dot"
 msgstr "Запятая-точка"
 
-#: core/classes/class.affiliatepress_settings.php:2329
+#: core/classes/class.affiliatepress_settings.php:2341
 #@ affiliatepress-affiliate-marketing
 msgid "Dot-Comma"
 msgstr "Точка-запятая"
 
-#: core/classes/class.affiliatepress_settings.php:2334
+#: core/classes/class.affiliatepress_settings.php:2346
 #@ affiliatepress-affiliate-marketing
 msgid "Space-Dot"
 msgstr "Пробел-точка"
 
-#: core/classes/class.affiliatepress_settings.php:2339
+#: core/classes/class.affiliatepress_settings.php:2351
 #@ affiliatepress-affiliate-marketing
 msgid "Space-Comma"
 msgstr "Пробел-запятая"
 
-#: core/classes/class.affiliatepress_settings.php:2344
+#: core/classes/class.affiliatepress_settings.php:2356
 #@ affiliatepress-affiliate-marketing
 msgid "Custom"
 msgstr "Пользовательский"
 
-#: core/classes/class.affiliatepress_settings.php:2362
+#: core/classes/class.affiliatepress_settings.php:2374
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter company name"
 msgstr "Введите название компании"
 
-#: core/classes/class.affiliatepress_settings.php:2369
+#: core/classes/class.affiliatepress_settings.php:2381
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter from name"
 msgstr "Введите имя"
 
-#: core/classes/class.affiliatepress_settings.php:2376
+#: core/classes/class.affiliatepress_settings.php:2388
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter from email"
 msgstr "Введите адрес электронной почты"
 
-#: core/classes/class.affiliatepress_settings.php:2383
-#: core/classes/class.affiliatepress_settings.php:2506
+#: core/classes/class.affiliatepress_settings.php:2395
+#: core/classes/class.affiliatepress_settings.php:2518
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter sender url"
 msgstr "Введите URL отправителя"
 
-#: core/classes/class.affiliatepress_settings.php:2390
-#: core/classes/class.affiliatepress_settings.php:2513
+#: core/classes/class.affiliatepress_settings.php:2402
+#: core/classes/class.affiliatepress_settings.php:2525
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter admin email"
 msgstr "Введите адрес электронной почты администратора"
 
-#: core/classes/class.affiliatepress_settings.php:2397
-#: core/classes/class.affiliatepress_settings.php:2520
+#: core/classes/class.affiliatepress_settings.php:2409
+#: core/classes/class.affiliatepress_settings.php:2532
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter successfull redirection url"
 msgstr "Введите URL успешного перенаправления"
 
-#: core/classes/class.affiliatepress_settings.php:2404
-#: core/classes/class.affiliatepress_settings.php:2527
+#: core/classes/class.affiliatepress_settings.php:2416
+#: core/classes/class.affiliatepress_settings.php:2539
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter cancel redirection url"
 msgstr "Введите URL отмены перенаправления"
 
-#: core/classes/class.affiliatepress_settings.php:2411
-#: core/classes/class.affiliatepress_settings.php:2534
+#: core/classes/class.affiliatepress_settings.php:2423
+#: core/classes/class.affiliatepress_settings.php:2546
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter smtp port"
 msgstr "Введите порт smtp"
 
-#: core/classes/class.affiliatepress_settings.php:2418
-#: core/classes/class.affiliatepress_settings.php:2541
+#: core/classes/class.affiliatepress_settings.php:2430
+#: core/classes/class.affiliatepress_settings.php:2553
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter smtp host"
 msgstr "Введите хост smtp"
 
-#: core/classes/class.affiliatepress_settings.php:2425
-#: core/classes/class.affiliatepress_settings.php:2548
+#: core/classes/class.affiliatepress_settings.php:2437
+#: core/classes/class.affiliatepress_settings.php:2560
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter smtp secure"
 msgstr "Введите защищенный smtp"
 
-#: core/classes/class.affiliatepress_settings.php:2432
-#: core/classes/class.affiliatepress_settings.php:2555
+#: core/classes/class.affiliatepress_settings.php:2444
+#: core/classes/class.affiliatepress_settings.php:2567
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter gmail client ID"
 msgstr "Введите идентификатор клиента gmail"
 
-#: core/classes/class.affiliatepress_settings.php:2439
-#: core/classes/class.affiliatepress_settings.php:2562
+#: core/classes/class.affiliatepress_settings.php:2451
+#: core/classes/class.affiliatepress_settings.php:2574
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter gmail client secret"
 msgstr "Введите секрет клиента gmail"
 
-#: core/classes/class.affiliatepress_settings.php:2492
+#: core/classes/class.affiliatepress_settings.php:2504
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter sender name"
 msgstr "Введите имя отправителя"
 
-#: core/classes/class.affiliatepress_settings.php:2499
+#: core/classes/class.affiliatepress_settings.php:2511
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter sender email"
 msgstr "Введите отправитель email"
 
 #: core/classes/class.affiliatepress.php:3904
-#: core/classes/class.affiliatepress_settings.php:2572
-#: core/classes/class.affiliatepress_settings.php:2588
-#: core/classes/class.affiliatepress_settings.php:2604
+#: core/classes/class.affiliatepress_settings.php:2584
+#: core/classes/class.affiliatepress_settings.php:2600
+#: core/classes/class.affiliatepress_settings.php:2616
 #: core/views/upgrade_latest_data.php:121
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter email address"
 msgstr "Пожалуйста, введите адрес электронной почты"
 
-#: core/classes/class.affiliatepress_settings.php:2579
-#: core/classes/class.affiliatepress_settings.php:2595
-#: core/classes/class.affiliatepress_settings.php:2611
+#: core/classes/class.affiliatepress_settings.php:2591
+#: core/classes/class.affiliatepress_settings.php:2607
+#: core/classes/class.affiliatepress_settings.php:2623
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter message"
 msgstr "Пожалуйста, введите сообщение"
 
-#: core/classes/class.affiliatepress_settings.php:2638
+#: core/classes/class.affiliatepress_settings.php:2650
 #@ affiliatepress-affiliate-marketing
 msgid "Last 1 Day"
 msgstr "Последний 1 день"
 
-#: core/classes/class.affiliatepress_settings.php:2642
+#: core/classes/class.affiliatepress_settings.php:2654
 #@ affiliatepress-affiliate-marketing
 msgid "Last 3 Days"
 msgstr "Последние 3 дня"
 
-#: core/classes/class.affiliatepress_settings.php:2646
+#: core/classes/class.affiliatepress_settings.php:2658
 #@ affiliatepress-affiliate-marketing
 msgid "Last 1 Week"
 msgstr "Последняя 1 неделя"
 
-#: core/classes/class.affiliatepress_settings.php:2650
+#: core/classes/class.affiliatepress_settings.php:2662
 #@ affiliatepress-affiliate-marketing
 msgid "Last 2 Weeks"
 msgstr "Последние 2 недели"
 
-#: core/classes/class.affiliatepress_settings.php:2658
+#: core/classes/class.affiliatepress_settings.php:2670
 #: core/views/manage_language.php:148
 #@ affiliatepress-affiliate-marketing
 msgid "All"
 msgstr "Все"
 
-#: core/classes/class.affiliatepress_settings.php:2854
+#: core/classes/class.affiliatepress_settings.php:2866
 #@ affiliatepress-affiliate-marketing
 msgid "Settings has been updated successfully."
 msgstr "Настройки успешно обновлены."
 
-#: core/classes/class.affiliatepress_settings.php:2942
+#: core/classes/class.affiliatepress_settings.php:2954
 #@ affiliatepress-affiliate-marketing
 msgid "Settings has been fetched successfully"
 msgstr "Настройки успешно получены"
@@ -2229,13 +2229,13 @@ msgstr "Пожалуйста, введите фамилию"
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:182
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:245
 #: core/classes/frontend/class.affiliatepress_affiliate_panel.php:321
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1572
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:1580
 #: core/classes/frontend/class.affiliatepress_affiliate_register.php:90
 #@ affiliatepress-affiliate-marketing
 msgid "Something wrong..."
 msgstr "Что-то не так..."
 
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2144
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2152
 #@ affiliatepress-affiliate-marketing
 msgid "Login Successfully"
 msgstr "Вход выполнен успешно"
@@ -2245,35 +2245,35 @@ msgstr "Вход выполнен успешно"
 msgid "We have sent you a password reset link, Please check your mail."
 msgstr "Мы отправили вам ссылку для сброса пароля. Проверьте почту."
 
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2268
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2276
 #@ affiliatepress-affiliate-marketing
 msgid "Someone requested that the password be reset for the following account:"
 msgstr "Кто-то запросил сброс пароля для следующей учетной записи:"
 
 #. translators: 1. Username
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2271
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2279
 #, php-format
 #@ affiliatepress-affiliate-marketing
 msgid "Username: %s"
 msgstr "Имя пользователя: %s"
 
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2272
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2280
 #@ affiliatepress-affiliate-marketing
 msgid "If this was a mistake, just ignore this email and nothing will happen."
 msgstr "Если это ошибка, просто проигнорируйте это письмо, и ничего не произойдет."
 
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2273
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2281
 #@ affiliatepress-affiliate-marketing
 msgid "To reset your password, visit the following address:"
 msgstr "Чтобы сбросить пароль, перейдите по следующему адресу:"
 
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2279
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:2287
 #, php-format
 #@ affiliatepress-affiliate-marketing
 msgid "[%s] Password Reset"
 msgstr "[%s] Сброс пароля"
 
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4172
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4180
 #@ affiliatepress-affiliate-marketing
 msgid "Days"
 msgstr "Дни"
@@ -3350,7 +3350,7 @@ msgstr "HTML-код"
 msgid "Copy Code"
 msgstr "Копировать код"
 
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4168
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4176
 #@ affiliatepress-affiliate-marketing
 msgid "Commission Rates :"
 msgstr "Ставки комиссии:"
@@ -3427,7 +3427,7 @@ msgid "Now"
 msgstr "Сейчас"
 
 #: core/classes/class.affiliatepress.php:2453
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4779
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4787
 #: core/views/manage_language.php:23
 #@ affiliatepress-affiliate-marketing
 msgid "Today"
@@ -4387,7 +4387,7 @@ msgid "To"
 msgstr "Кому"
 
 #: core/classes/class.affiliatepress_email_notifications.php:151
-#: core/classes/class.affiliatepress_settings.php:917
+#: core/classes/class.affiliatepress_settings.php:929
 #@ affiliatepress-affiliate-marketing
 msgid "Test Email Sent Successfully"
 msgstr "Тестовое письмо отправлено успешно"
@@ -4509,141 +4509,141 @@ msgstr "Поля профиля партнера успешно обновлен
 #: core/classes/class.affiliatepress_affiliate_fields.php:978
 #: core/classes/class.affiliatepress_affiliate_fields.php:985
 #: core/classes/class.affiliatepress_affiliate_fields.php:992
-#: core/classes/class.affiliatepress_settings.php:1073
-#: core/classes/class.affiliatepress_settings.php:1080
-#: core/classes/class.affiliatepress_settings.php:1087
-#: core/classes/class.affiliatepress_settings.php:1094
-#: core/classes/class.affiliatepress_settings.php:1101
-#: core/classes/class.affiliatepress_settings.php:1108
-#: core/classes/class.affiliatepress_settings.php:1115
-#: core/classes/class.affiliatepress_settings.php:1123
-#: core/classes/class.affiliatepress_settings.php:1130
-#: core/classes/class.affiliatepress_settings.php:1137
-#: core/classes/class.affiliatepress_settings.php:1144
-#: core/classes/class.affiliatepress_settings.php:1151
-#: core/classes/class.affiliatepress_settings.php:1158
-#: core/classes/class.affiliatepress_settings.php:1165
-#: core/classes/class.affiliatepress_settings.php:1172
-#: core/classes/class.affiliatepress_settings.php:1179
-#: core/classes/class.affiliatepress_settings.php:1186
-#: core/classes/class.affiliatepress_settings.php:1193
-#: core/classes/class.affiliatepress_settings.php:1200
-#: core/classes/class.affiliatepress_settings.php:1207
-#: core/classes/class.affiliatepress_settings.php:1214
-#: core/classes/class.affiliatepress_settings.php:1221
-#: core/classes/class.affiliatepress_settings.php:1228
-#: core/classes/class.affiliatepress_settings.php:1235
-#: core/classes/class.affiliatepress_settings.php:1242
-#: core/classes/class.affiliatepress_settings.php:1249
-#: core/classes/class.affiliatepress_settings.php:1256
-#: core/classes/class.affiliatepress_settings.php:1263
-#: core/classes/class.affiliatepress_settings.php:1270
-#: core/classes/class.affiliatepress_settings.php:1277
-#: core/classes/class.affiliatepress_settings.php:1284
-#: core/classes/class.affiliatepress_settings.php:1291
-#: core/classes/class.affiliatepress_settings.php:1298
-#: core/classes/class.affiliatepress_settings.php:1305
-#: core/classes/class.affiliatepress_settings.php:1312
-#: core/classes/class.affiliatepress_settings.php:1319
-#: core/classes/class.affiliatepress_settings.php:1326
-#: core/classes/class.affiliatepress_settings.php:1333
-#: core/classes/class.affiliatepress_settings.php:1340
-#: core/classes/class.affiliatepress_settings.php:1347
-#: core/classes/class.affiliatepress_settings.php:1354
-#: core/classes/class.affiliatepress_settings.php:1361
-#: core/classes/class.affiliatepress_settings.php:1368
-#: core/classes/class.affiliatepress_settings.php:1375
-#: core/classes/class.affiliatepress_settings.php:1382
-#: core/classes/class.affiliatepress_settings.php:1389
-#: core/classes/class.affiliatepress_settings.php:1396
-#: core/classes/class.affiliatepress_settings.php:1403
-#: core/classes/class.affiliatepress_settings.php:1410
-#: core/classes/class.affiliatepress_settings.php:1417
-#: core/classes/class.affiliatepress_settings.php:1424
-#: core/classes/class.affiliatepress_settings.php:1431
-#: core/classes/class.affiliatepress_settings.php:1438
-#: core/classes/class.affiliatepress_settings.php:1445
-#: core/classes/class.affiliatepress_settings.php:1452
-#: core/classes/class.affiliatepress_settings.php:1459
-#: core/classes/class.affiliatepress_settings.php:1466
-#: core/classes/class.affiliatepress_settings.php:1473
-#: core/classes/class.affiliatepress_settings.php:1480
-#: core/classes/class.affiliatepress_settings.php:1487
-#: core/classes/class.affiliatepress_settings.php:1494
-#: core/classes/class.affiliatepress_settings.php:1501
-#: core/classes/class.affiliatepress_settings.php:1508
-#: core/classes/class.affiliatepress_settings.php:1515
-#: core/classes/class.affiliatepress_settings.php:1522
-#: core/classes/class.affiliatepress_settings.php:1529
-#: core/classes/class.affiliatepress_settings.php:1536
-#: core/classes/class.affiliatepress_settings.php:1543
-#: core/classes/class.affiliatepress_settings.php:1550
-#: core/classes/class.affiliatepress_settings.php:1557
-#: core/classes/class.affiliatepress_settings.php:1564
-#: core/classes/class.affiliatepress_settings.php:1572
-#: core/classes/class.affiliatepress_settings.php:1579
-#: core/classes/class.affiliatepress_settings.php:1586
-#: core/classes/class.affiliatepress_settings.php:1593
-#: core/classes/class.affiliatepress_settings.php:1600
-#: core/classes/class.affiliatepress_settings.php:1607
-#: core/classes/class.affiliatepress_settings.php:1614
-#: core/classes/class.affiliatepress_settings.php:1621
-#: core/classes/class.affiliatepress_settings.php:1628
-#: core/classes/class.affiliatepress_settings.php:1635
-#: core/classes/class.affiliatepress_settings.php:1642
-#: core/classes/class.affiliatepress_settings.php:1649
-#: core/classes/class.affiliatepress_settings.php:1656
-#: core/classes/class.affiliatepress_settings.php:1663
-#: core/classes/class.affiliatepress_settings.php:1670
-#: core/classes/class.affiliatepress_settings.php:1677
-#: core/classes/class.affiliatepress_settings.php:1684
-#: core/classes/class.affiliatepress_settings.php:1691
-#: core/classes/class.affiliatepress_settings.php:1698
-#: core/classes/class.affiliatepress_settings.php:1705
-#: core/classes/class.affiliatepress_settings.php:1712
-#: core/classes/class.affiliatepress_settings.php:1719
-#: core/classes/class.affiliatepress_settings.php:1726
-#: core/classes/class.affiliatepress_settings.php:1733
-#: core/classes/class.affiliatepress_settings.php:1740
-#: core/classes/class.affiliatepress_settings.php:1747
-#: core/classes/class.affiliatepress_settings.php:1754
-#: core/classes/class.affiliatepress_settings.php:1761
-#: core/classes/class.affiliatepress_settings.php:1768
-#: core/classes/class.affiliatepress_settings.php:1775
-#: core/classes/class.affiliatepress_settings.php:1782
-#: core/classes/class.affiliatepress_settings.php:1789
-#: core/classes/class.affiliatepress_settings.php:1796
-#: core/classes/class.affiliatepress_settings.php:1803
-#: core/classes/class.affiliatepress_settings.php:1810
-#: core/classes/class.affiliatepress_settings.php:1817
-#: core/classes/class.affiliatepress_settings.php:1824
-#: core/classes/class.affiliatepress_settings.php:1831
-#: core/classes/class.affiliatepress_settings.php:1838
-#: core/classes/class.affiliatepress_settings.php:1845
-#: core/classes/class.affiliatepress_settings.php:1852
-#: core/classes/class.affiliatepress_settings.php:1859
-#: core/classes/class.affiliatepress_settings.php:1866
-#: core/classes/class.affiliatepress_settings.php:1873
-#: core/classes/class.affiliatepress_settings.php:1880
-#: core/classes/class.affiliatepress_settings.php:1887
-#: core/classes/class.affiliatepress_settings.php:1894
-#: core/classes/class.affiliatepress_settings.php:1901
-#: core/classes/class.affiliatepress_settings.php:1908
-#: core/classes/class.affiliatepress_settings.php:1915
-#: core/classes/class.affiliatepress_settings.php:1922
-#: core/classes/class.affiliatepress_settings.php:1929
-#: core/classes/class.affiliatepress_settings.php:1936
-#: core/classes/class.affiliatepress_settings.php:1943
-#: core/classes/class.affiliatepress_settings.php:1950
-#: core/classes/class.affiliatepress_settings.php:1957
-#: core/classes/class.affiliatepress_settings.php:1964
-#: core/classes/class.affiliatepress_settings.php:1971
-#: core/classes/class.affiliatepress_settings.php:1978
-#: core/classes/class.affiliatepress_settings.php:1985
-#: core/classes/class.affiliatepress_settings.php:1992
-#: core/classes/class.affiliatepress_settings.php:1999
-#: core/classes/class.affiliatepress_settings.php:2006
-#: core/classes/class.affiliatepress_settings.php:2013
+#: core/classes/class.affiliatepress_settings.php:1085
+#: core/classes/class.affiliatepress_settings.php:1092
+#: core/classes/class.affiliatepress_settings.php:1099
+#: core/classes/class.affiliatepress_settings.php:1106
+#: core/classes/class.affiliatepress_settings.php:1113
+#: core/classes/class.affiliatepress_settings.php:1120
+#: core/classes/class.affiliatepress_settings.php:1127
+#: core/classes/class.affiliatepress_settings.php:1135
+#: core/classes/class.affiliatepress_settings.php:1142
+#: core/classes/class.affiliatepress_settings.php:1149
+#: core/classes/class.affiliatepress_settings.php:1156
+#: core/classes/class.affiliatepress_settings.php:1163
+#: core/classes/class.affiliatepress_settings.php:1170
+#: core/classes/class.affiliatepress_settings.php:1177
+#: core/classes/class.affiliatepress_settings.php:1184
+#: core/classes/class.affiliatepress_settings.php:1191
+#: core/classes/class.affiliatepress_settings.php:1198
+#: core/classes/class.affiliatepress_settings.php:1205
+#: core/classes/class.affiliatepress_settings.php:1212
+#: core/classes/class.affiliatepress_settings.php:1219
+#: core/classes/class.affiliatepress_settings.php:1226
+#: core/classes/class.affiliatepress_settings.php:1233
+#: core/classes/class.affiliatepress_settings.php:1240
+#: core/classes/class.affiliatepress_settings.php:1247
+#: core/classes/class.affiliatepress_settings.php:1254
+#: core/classes/class.affiliatepress_settings.php:1261
+#: core/classes/class.affiliatepress_settings.php:1268
+#: core/classes/class.affiliatepress_settings.php:1275
+#: core/classes/class.affiliatepress_settings.php:1282
+#: core/classes/class.affiliatepress_settings.php:1289
+#: core/classes/class.affiliatepress_settings.php:1296
+#: core/classes/class.affiliatepress_settings.php:1303
+#: core/classes/class.affiliatepress_settings.php:1310
+#: core/classes/class.affiliatepress_settings.php:1317
+#: core/classes/class.affiliatepress_settings.php:1324
+#: core/classes/class.affiliatepress_settings.php:1331
+#: core/classes/class.affiliatepress_settings.php:1338
+#: core/classes/class.affiliatepress_settings.php:1345
+#: core/classes/class.affiliatepress_settings.php:1352
+#: core/classes/class.affiliatepress_settings.php:1359
+#: core/classes/class.affiliatepress_settings.php:1366
+#: core/classes/class.affiliatepress_settings.php:1373
+#: core/classes/class.affiliatepress_settings.php:1380
+#: core/classes/class.affiliatepress_settings.php:1387
+#: core/classes/class.affiliatepress_settings.php:1394
+#: core/classes/class.affiliatepress_settings.php:1401
+#: core/classes/class.affiliatepress_settings.php:1408
+#: core/classes/class.affiliatepress_settings.php:1415
+#: core/classes/class.affiliatepress_settings.php:1422
+#: core/classes/class.affiliatepress_settings.php:1429
+#: core/classes/class.affiliatepress_settings.php:1436
+#: core/classes/class.affiliatepress_settings.php:1443
+#: core/classes/class.affiliatepress_settings.php:1450
+#: core/classes/class.affiliatepress_settings.php:1457
+#: core/classes/class.affiliatepress_settings.php:1464
+#: core/classes/class.affiliatepress_settings.php:1471
+#: core/classes/class.affiliatepress_settings.php:1478
+#: core/classes/class.affiliatepress_settings.php:1485
+#: core/classes/class.affiliatepress_settings.php:1492
+#: core/classes/class.affiliatepress_settings.php:1499
+#: core/classes/class.affiliatepress_settings.php:1506
+#: core/classes/class.affiliatepress_settings.php:1513
+#: core/classes/class.affiliatepress_settings.php:1520
+#: core/classes/class.affiliatepress_settings.php:1527
+#: core/classes/class.affiliatepress_settings.php:1534
+#: core/classes/class.affiliatepress_settings.php:1541
+#: core/classes/class.affiliatepress_settings.php:1548
+#: core/classes/class.affiliatepress_settings.php:1555
+#: core/classes/class.affiliatepress_settings.php:1562
+#: core/classes/class.affiliatepress_settings.php:1569
+#: core/classes/class.affiliatepress_settings.php:1576
+#: core/classes/class.affiliatepress_settings.php:1584
+#: core/classes/class.affiliatepress_settings.php:1591
+#: core/classes/class.affiliatepress_settings.php:1598
+#: core/classes/class.affiliatepress_settings.php:1605
+#: core/classes/class.affiliatepress_settings.php:1612
+#: core/classes/class.affiliatepress_settings.php:1619
+#: core/classes/class.affiliatepress_settings.php:1626
+#: core/classes/class.affiliatepress_settings.php:1633
+#: core/classes/class.affiliatepress_settings.php:1640
+#: core/classes/class.affiliatepress_settings.php:1647
+#: core/classes/class.affiliatepress_settings.php:1654
+#: core/classes/class.affiliatepress_settings.php:1661
+#: core/classes/class.affiliatepress_settings.php:1668
+#: core/classes/class.affiliatepress_settings.php:1675
+#: core/classes/class.affiliatepress_settings.php:1682
+#: core/classes/class.affiliatepress_settings.php:1689
+#: core/classes/class.affiliatepress_settings.php:1696
+#: core/classes/class.affiliatepress_settings.php:1703
+#: core/classes/class.affiliatepress_settings.php:1710
+#: core/classes/class.affiliatepress_settings.php:1717
+#: core/classes/class.affiliatepress_settings.php:1724
+#: core/classes/class.affiliatepress_settings.php:1731
+#: core/classes/class.affiliatepress_settings.php:1738
+#: core/classes/class.affiliatepress_settings.php:1745
+#: core/classes/class.affiliatepress_settings.php:1752
+#: core/classes/class.affiliatepress_settings.php:1759
+#: core/classes/class.affiliatepress_settings.php:1766
+#: core/classes/class.affiliatepress_settings.php:1773
+#: core/classes/class.affiliatepress_settings.php:1780
+#: core/classes/class.affiliatepress_settings.php:1787
+#: core/classes/class.affiliatepress_settings.php:1794
+#: core/classes/class.affiliatepress_settings.php:1801
+#: core/classes/class.affiliatepress_settings.php:1808
+#: core/classes/class.affiliatepress_settings.php:1815
+#: core/classes/class.affiliatepress_settings.php:1822
+#: core/classes/class.affiliatepress_settings.php:1829
+#: core/classes/class.affiliatepress_settings.php:1836
+#: core/classes/class.affiliatepress_settings.php:1843
+#: core/classes/class.affiliatepress_settings.php:1850
+#: core/classes/class.affiliatepress_settings.php:1857
+#: core/classes/class.affiliatepress_settings.php:1864
+#: core/classes/class.affiliatepress_settings.php:1871
+#: core/classes/class.affiliatepress_settings.php:1878
+#: core/classes/class.affiliatepress_settings.php:1885
+#: core/classes/class.affiliatepress_settings.php:1892
+#: core/classes/class.affiliatepress_settings.php:1899
+#: core/classes/class.affiliatepress_settings.php:1906
+#: core/classes/class.affiliatepress_settings.php:1913
+#: core/classes/class.affiliatepress_settings.php:1920
+#: core/classes/class.affiliatepress_settings.php:1927
+#: core/classes/class.affiliatepress_settings.php:1934
+#: core/classes/class.affiliatepress_settings.php:1941
+#: core/classes/class.affiliatepress_settings.php:1948
+#: core/classes/class.affiliatepress_settings.php:1955
+#: core/classes/class.affiliatepress_settings.php:1962
+#: core/classes/class.affiliatepress_settings.php:1969
+#: core/classes/class.affiliatepress_settings.php:1976
+#: core/classes/class.affiliatepress_settings.php:1983
+#: core/classes/class.affiliatepress_settings.php:1990
+#: core/classes/class.affiliatepress_settings.php:1997
+#: core/classes/class.affiliatepress_settings.php:2004
+#: core/classes/class.affiliatepress_settings.php:2011
+#: core/classes/class.affiliatepress_settings.php:2018
+#: core/classes/class.affiliatepress_settings.php:2025
 #@ affiliatepress-affiliate-marketing
 msgid "This field is required."
 msgstr "Это поле обязательно для заполнения."
@@ -5490,25 +5490,25 @@ msgid "Please specify"
 msgstr "Пожалуйста, укажите"
 
 #: core/classes/class.affiliatepress.php:2458
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4784
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4792
 #@ affiliatepress-affiliate-marketing
 msgid "Yesterday"
 msgstr "Вчера"
 
 #: core/classes/class.affiliatepress.php:2463
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4789
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4797
 #@ affiliatepress-affiliate-marketing
 msgid "This Week"
 msgstr "На этой неделе"
 
 #: core/classes/class.affiliatepress.php:2480
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4806
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4814
 #@ affiliatepress-affiliate-marketing
 msgid "This Month"
 msgstr "В этом месяце"
 
 #: core/classes/class.affiliatepress.php:2486
-#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4812
+#: core/classes/frontend/class.affiliatepress_affiliate_panel.php:4820
 #@ affiliatepress-affiliate-marketing
 msgid "30 Days"
 msgstr "30 дней"
@@ -5683,14 +5683,14 @@ msgstr "Привет, администратор, платеж пользова�
 #: core/classes/class.affiliatepress_payout.php:1627
 #: core/classes/class.affiliatepress_settings.php:99
 #: core/classes/class.affiliatepress_settings.php:201
-#: core/classes/class.affiliatepress_settings.php:336
-#: core/classes/class.affiliatepress_settings.php:616
-#: core/classes/class.affiliatepress_settings.php:810
-#: core/classes/class.affiliatepress_settings.php:873
-#: core/classes/class.affiliatepress_settings.php:2783
-#: core/classes/class.affiliatepress_settings.php:2888
-#: core/classes/class.affiliatepress_settings.php:3711
-#: core/classes/class.affiliatepress_settings.php:3763
+#: core/classes/class.affiliatepress_settings.php:344
+#: core/classes/class.affiliatepress_settings.php:628
+#: core/classes/class.affiliatepress_settings.php:822
+#: core/classes/class.affiliatepress_settings.php:885
+#: core/classes/class.affiliatepress_settings.php:2795
+#: core/classes/class.affiliatepress_settings.php:2900
+#: core/classes/class.affiliatepress_settings.php:3723
+#: core/classes/class.affiliatepress_settings.php:3775
 #: core/classes/class.affiliatepress_visits.php:95
 #: core/classes/class.affiliatepress_wizard.php:240
 #: core/classes/class.affiliatepress_wizard.php:391
@@ -5953,25 +5953,25 @@ msgstr "Сброс мастера AffiliatePress"
 msgid "Setup Wizard"
 msgstr "Мастер установки"
 
-#: core/classes/class.affiliatepress_settings.php:955
+#: core/classes/class.affiliatepress_settings.php:967
 #: core/classes/class.affiliatepress_wizard.php:156
 #@ affiliatepress-affiliate-marketing
 msgid "Inherit Fonts"
 msgstr "Наследовать шрифты"
 
-#: core/classes/class.affiliatepress_settings.php:959
+#: core/classes/class.affiliatepress_settings.php:971
 #: core/classes/class.affiliatepress_wizard.php:160
 #@ affiliatepress-affiliate-marketing
 msgid "Default Fonts"
 msgstr "Шрифты по умолчанию"
 
-#: core/classes/class.affiliatepress_settings.php:963
+#: core/classes/class.affiliatepress_settings.php:975
 #: core/classes/class.affiliatepress_wizard.php:164
 #@ affiliatepress-affiliate-marketing
 msgid "Google Fonts"
 msgstr "Google Шрифты"
 
-#: core/classes/class.affiliatepress_settings.php:3731
+#: core/classes/class.affiliatepress_settings.php:3743
 #@ affiliatepress-affiliate-marketing
 msgid "Configuration reset successfully."
 msgstr "Конфигурация сброшена успешно."
@@ -7360,12 +7360,12 @@ msgstr "Все посещения"
 msgid "Not converted"
 msgstr "Без конверсий"
 
-#: core/classes/class.affiliatepress_settings.php:3794
+#: core/classes/class.affiliatepress_settings.php:3806
 #@ affiliatepress-affiliate-marketing
 msgid "AffiliatePress page link get."
 msgstr "Получить ссылку на страницу AffiliatePress."
 
-#: core/classes/class.affiliatepress_settings.php:3799
+#: core/classes/class.affiliatepress_settings.php:3811
 #@ affiliatepress-affiliate-marketing
 msgid "Page Not Found"
 msgstr "Страница не найдена"
@@ -7698,7 +7698,7 @@ msgid "Please upload maximum 1 MB file only."
 msgstr "Максимальный размер загружаемого файла — 1 МБ."
 
 #: core/classes/class.affiliatepress.php:3782
-#: core/classes/class.affiliatepress_settings.php:1036
+#: core/classes/class.affiliatepress_settings.php:1048
 #: core/views/upgrade_latest_data.php:117
 #@ affiliatepress-affiliate-marketing
 msgid "Please enter a valid URL."
@@ -7715,7 +7715,7 @@ msgstr "Пожалуйста, загружайте только файлы в ф
 msgid "Please upload maximum 5 MB file only"
 msgstr "Максимальный размер загружаемого файла — 5 МБ."
 
-#: core/classes/class.affiliatepress_settings.php:1017
+#: core/classes/class.affiliatepress_settings.php:1029
 #@ affiliatepress-affiliate-marketing
 msgid "Please add custom affiliate link limit."
 msgstr "Пожалуйста, добавьте ограничение на количество пользовательских партнерских ссылок."
@@ -7821,7 +7821,7 @@ msgstr "Отключить комиссию за смену тарифного �
 msgid "Hey %1$s, %2$s Great news! %3$s Your affiliate earning is processed. Your commission of %4$s has been paid. Thanks for being an awesome partner! %5$s Team %6$s"
 msgstr "Привет, %1$s! %2$s Отличные новости! %3$s Ваше партнерское вознаграждение обработано. Ваша комиссия в размере %4$s выплачена. Спасибо, что вы — такой замечательный партнер! %5$s Команда %6$s"
 
-#: core/classes/class.affiliatepress_settings.php:1031
+#: core/classes/class.affiliatepress_settings.php:1043
 #@ affiliatepress-affiliate-marketing
 msgid "Please add Default affiliate url."
 msgstr "Пожалуйста, добавьте URL-адрес партнёрской ссылки по умолчанию."
@@ -7866,6 +7866,6 @@ msgstr "Введите творческий текст"
 #. translators: plugin header field 'Version'
 #: affiliatepress-affiliate-marketing.php:0
 #@ affiliatepress-affiliate-marketing
-msgid "3.8"
-msgstr "3.8"
+msgid "3.9"
+msgstr "3.9"
 

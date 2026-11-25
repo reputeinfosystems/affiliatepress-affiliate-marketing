@@ -1860,9 +1860,9 @@ if (! class_exists('affiliatepress_affiliates') ) {
                     $affiliatepress_upload_res->affiliatepress_allowed_ext        = array();
                     $affiliatepress_upload_response = $affiliatepress_upload_res->affiliatepress_process_upload( $affiliatepress_upload_path );
 
-                    $affiliatepress_user_img_url_old = basename($affiliatepress_user_img_url);
                     if( true == $affiliatepress_upload_response ){
 
+                        $affiliatepress_user_img_url_old = basename($affiliatepress_user_img_url);
                         $affiliatepress_user_image_new_url   = AFFILIATEPRESS_UPLOAD_URL . '/' . $affiliatepress_new_file_name;
                         $this->affiliatepress_update_record($affiliatepress_tbl_ap_affiliates, array('ap_affiliates_user_avatar' => basename($affiliatepress_user_image_new_url)), array( 'ap_affiliates_id' => $affiliatepress_affiliates_id ));
                         if( file_exists( AFFILIATEPRESS_TMP_IMAGES_DIR . '/' . $affiliatepress_user_img_url_old ) ){

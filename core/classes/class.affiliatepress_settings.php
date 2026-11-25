@@ -266,6 +266,14 @@ if (! class_exists('affiliatepress_settings') ) {
 
             if (! empty($_REQUEST['affiliatepess_action']) && 'download_log' == sanitize_text_field($_REQUEST['affiliatepess_action']) ) { // phpcs:ignore
 
+                if ( ! is_user_logged_in() || ! current_user_can('affiliatepress_settings') ) {
+                    return;
+                }
+                $affiliatepress_download_nonce = isset($_REQUEST['_wpnonce']) ? sanitize_text_field(wp_unslash($_REQUEST['_wpnonce'])) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+                if ( ! wp_verify_nonce($affiliatepress_download_nonce, 'affiliatepress_download_log_file') ) {
+                    return;
+                }
+
                 $affiliatepress_filename = ! empty($_REQUEST['file']) ? basename(sanitize_file_name($_REQUEST['file'])) : ''; // phpcs:ignore 
                 if (! empty($affiliatepress_filename) ) {
                     $affiliatepress_file_path = AFFILIATEPRESS_UPLOAD_DIR . '/' . basename($affiliatepress_filename);
@@ -392,7 +400,7 @@ if (! class_exists('affiliatepress_settings') ) {
                     WP_Filesystem();
                     global $wp_filesystem;
     
-                    $affiliatepesss_debug_log_file_name = 'affiliatepess_debug_logs_' . $affiliatepess_view_log_selector . '_' . $affiliatepess_selected_download_duration;
+                    $affiliatepesss_debug_log_file_name = 'affiliatepess_debug_logs_' . $affiliatepess_view_log_selector . '_' . $affiliatepess_selected_download_duration . '_' . strtolower(wp_generate_password(12, false));
                     $result                            = $wp_filesystem->put_contents(AFFILIATEPRESS_UPLOAD_DIR . '/' . $affiliatepesss_debug_log_file_name . '.txt', $affiliatepess_download_data, 0777);
     
                     $affiliatepress_debug_log_file_name = '';
@@ -412,7 +420,7 @@ if (! class_exists('affiliatepress_settings') ) {
                     $response['variant']    = 'success';
                     $response['title']      = esc_html__('Success', 'affiliatepress-affiliate-marketing');
                     $response['msg']        = esc_html__('log download successfully', 'affiliatepress-affiliate-marketing');
-                    $response['url'] = admin_url('admin.php?page=affiliatepress&module=settings&affiliatepess_action=download_log&file=' . $affiliatepress_debug_log_file_name);
+                    $response['url'] = add_query_arg( '_wpnonce', wp_create_nonce( 'affiliatepress_download_log_file' ), admin_url('admin.php?page=affiliatepress&module=settings&affiliatepess_action=download_log&file=' . $affiliatepress_debug_log_file_name) );
                     echo wp_json_encode($response);
                     exit();
 
@@ -445,7 +453,7 @@ if (! class_exists('affiliatepress_settings') ) {
                     WP_Filesystem();
                     global $wp_filesystem;
     
-                    $affiliatepesss_debug_log_file_name = 'affiliatepess_debug_logs_' . $affiliatepess_view_log_selector . '_' . $affiliatepess_selected_download_duration;
+                    $affiliatepesss_debug_log_file_name = 'affiliatepess_debug_logs_' . $affiliatepess_view_log_selector . '_' . $affiliatepess_selected_download_duration . '_' . strtolower(wp_generate_password(12, false));
                     $result                            = $wp_filesystem->put_contents(AFFILIATEPRESS_UPLOAD_DIR . '/' . $affiliatepesss_debug_log_file_name . '.txt', $affiliatepess_download_data, 0777);
     
                     $affiliatepress_debug_log_file_name = '';
@@ -465,7 +473,7 @@ if (! class_exists('affiliatepress_settings') ) {
                     $response['variant']    = 'success';
                     $response['title']      = esc_html__('Success', 'affiliatepress-affiliate-marketing');
                     $response['msg']        = esc_html__('log download successfully', 'affiliatepress-affiliate-marketing');
-                    $response['url'] = admin_url('admin.php?page=affiliatepress&module=settings&affiliatepess_action=download_log&file=' . $affiliatepress_debug_log_file_name);
+                    $response['url'] = add_query_arg( '_wpnonce', wp_create_nonce( 'affiliatepress_download_log_file' ), admin_url('admin.php?page=affiliatepress&module=settings&affiliatepess_action=download_log&file=' . $affiliatepress_debug_log_file_name) );
                     echo wp_json_encode($response);
                     exit();
 
@@ -498,7 +506,7 @@ if (! class_exists('affiliatepress_settings') ) {
                     WP_Filesystem();
                     global $wp_filesystem;
     
-                    $affiliatepesss_debug_log_file_name = 'affiliatepess_debug_logs_' . $affiliatepess_view_log_selector . '_' . $affiliatepess_selected_download_duration;
+                    $affiliatepesss_debug_log_file_name = 'affiliatepess_debug_logs_' . $affiliatepess_view_log_selector . '_' . $affiliatepess_selected_download_duration . '_' . strtolower(wp_generate_password(12, false));
                     $result                            = $wp_filesystem->put_contents(AFFILIATEPRESS_UPLOAD_DIR . '/' . $affiliatepesss_debug_log_file_name . '.txt', $affiliatepess_download_data, 0777);
     
                     $affiliatepress_debug_log_file_name = '';
@@ -518,7 +526,7 @@ if (! class_exists('affiliatepress_settings') ) {
                     $response['variant']    = 'success';
                     $response['title']      = esc_html__('Success', 'affiliatepress-affiliate-marketing');
                     $response['msg']        = esc_html__('log download successfully', 'affiliatepress-affiliate-marketing');
-                    $response['url'] = admin_url('admin.php?page=affiliatepress&module=settings&affiliatepess_action=download_log&file=' . $affiliatepress_debug_log_file_name);
+                    $response['url'] = add_query_arg( '_wpnonce', wp_create_nonce( 'affiliatepress_download_log_file' ), admin_url('admin.php?page=affiliatepress&module=settings&affiliatepess_action=download_log&file=' . $affiliatepress_debug_log_file_name) );
                     echo wp_json_encode($response);
                     exit();
 
@@ -551,7 +559,7 @@ if (! class_exists('affiliatepress_settings') ) {
                     WP_Filesystem();
                     global $wp_filesystem;
     
-                    $affiliatepesss_debug_log_file_name = 'affiliatepess_debug_logs_' . $affiliatepess_view_log_selector . '_' . $affiliatepess_selected_download_duration;
+                    $affiliatepesss_debug_log_file_name = 'affiliatepess_debug_logs_' . $affiliatepess_view_log_selector . '_' . $affiliatepess_selected_download_duration . '_' . strtolower(wp_generate_password(12, false));
                     $result                            = $wp_filesystem->put_contents(AFFILIATEPRESS_UPLOAD_DIR . '/' . $affiliatepesss_debug_log_file_name . '.txt', $affiliatepess_download_data, 0777);
     
                     $affiliatepress_debug_log_file_name = '';
@@ -571,12 +579,16 @@ if (! class_exists('affiliatepress_settings') ) {
                     $response['variant']    = 'success';
                     $response['title']      = esc_html__('Success', 'affiliatepress-affiliate-marketing');
                     $response['msg']        = esc_html__('log download successfully', 'affiliatepress-affiliate-marketing');
-                    $response['url'] = admin_url('admin.php?page=affiliatepress&module=settings&affiliatepess_action=download_log&file=' . $affiliatepress_debug_log_file_name);
+                    $response['url'] = add_query_arg( '_wpnonce', wp_create_nonce( 'affiliatepress_download_log_file' ), admin_url('admin.php?page=affiliatepress&module=settings&affiliatepess_action=download_log&file=' . $affiliatepress_debug_log_file_name) );
                 }
     
             }
 
             $response = apply_filters('affiliatepress_modify_download_debug_log_data', $response ,$affiliatepess_view_log_selector ,$affiliatepess_selected_download_duration);
+
+            if ( is_array($response) && ! empty($response['url']) && is_string($response['url']) && false !== strpos($response['url'], 'affiliatepess_action=download_log') ) {
+                $response['url'] = add_query_arg('_wpnonce', wp_create_nonce('affiliatepress_download_log_file'), $response['url']);
+            }
 
             echo wp_json_encode($response);
             exit();            
