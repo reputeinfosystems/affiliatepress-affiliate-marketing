@@ -110,7 +110,7 @@ if (! class_exists('affiliatepress_affiliate_register') ) {
 
             $affiliatepress_username         = ! empty($_POST['username']) ? sanitize_text_field($_POST['username']) : ''; // phpcs:ignore 
 
-            $affiliatepress_password = ! empty($_POST['password']) ? sanitize_text_field(wp_unslash($_POST['password'])) : ''; 
+            $affiliatepress_password = ! empty($_POST['password']) ? wp_unslash($_POST['password']) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Reason: a password must not be sanitized
 
             $affiliatepress_confirm_password_field_settings = $AffiliatePress->affiliatepress_get_settings('confirm_password_field', 'field_settings');
             $affiliatepress_confirm_password_field_settings = !empty($affiliatepress_confirm_password_field_settings) ? maybe_unserialize($affiliatepress_confirm_password_field_settings) : array();
@@ -121,7 +121,7 @@ if (! class_exists('affiliatepress_affiliate_register') ) {
                 $affiliatepress_confirm_password_validation_msg = isset($affiliatepress_confirm_password_field_settings['confirm_password_validation_msg']) ? sanitize_text_field($affiliatepress_confirm_password_field_settings['confirm_password_validation_msg']) : '';
 
                 if($affiliatepress_is_display_confirm_password == "true"){
-                    $affiliatepress_confirm_password = ! empty($_POST['confirm_password']) ? sanitize_text_field(wp_unslash($_POST['confirm_password'])) : ''; 
+                    $affiliatepress_confirm_password = ! empty($_POST['confirm_password']) ? wp_unslash($_POST['confirm_password']) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Reason: a password must not be sanitized
                     if ($affiliatepress_password !== $affiliatepress_confirm_password) {
                         $response['msg'] = $affiliatepress_confirm_password_validation_msg.'.';
                         wp_send_json($response);
@@ -141,7 +141,7 @@ if (! class_exists('affiliatepress_affiliate_register') ) {
             $affiliatepress_firstname        = ! empty($_POST['firstname']) ? trim(sanitize_text_field($_POST['firstname'])) : ''; // phpcs:ignore 
             $affiliatepress_lastname         = ! empty($_POST['lastname']) ? trim(sanitize_text_field($_POST['lastname'])) : ''; // phpcs:ignore 
             $affiliatepress_email            = ! empty($_POST['email']) ? sanitize_email($_POST['email']) : ''; // phpcs:ignore 
-            $affiliatepress_password = ! empty($_POST['password']) ? sanitize_text_field($_POST['password']) : ''; // phpcs:ignore 
+            $affiliatepress_password = ! empty($_POST['password']) ? wp_unslash($_POST['password']) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Reason: a password must not be sanitized
             $affiliatepress_affiliates_payment_email = ! empty($_POST['ap_affiliates_payment_email']) ? trim(sanitize_text_field($_POST['ap_affiliates_payment_email'])) : ''; // phpcs:ignore
             $affiliatepress_affiliates_website = ! empty($_POST['ap_affiliates_website']) ? trim(sanitize_text_field($_POST['ap_affiliates_website'])) : ''; // phpcs:ignore 
             $affiliatepress_affiliates_promote_us = ! empty($_POST['ap_affiliates_promote_us']) ? trim(sanitize_text_field($_POST['ap_affiliates_promote_us'])) : ''; // phpcs:ignore
@@ -267,6 +267,12 @@ if (! class_exists('affiliatepress_affiliate_register') ) {
                     die();                        
                 }
                 $affiliatepress_affiliates_user_id = $affiliatepress_current_user_id;
+
+                $affiliatepress_current_user_data = get_userdata( $affiliatepress_current_user_id );
+                if( !empty( $affiliatepress_current_user_data ) ){
+                    $affiliatepress_email    = $affiliatepress_current_user_data->user_email;
+                    $affiliatepress_username = $affiliatepress_current_user_data->user_login;
+                }
             }
 
             $affiliatepress_affiliate_default_status = $AffiliatePress->affiliatepress_get_settings('affiliate_default_status', 'affiliate_settings');

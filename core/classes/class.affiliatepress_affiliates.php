@@ -666,7 +666,7 @@ if (! class_exists('affiliatepress_affiliates') ) {
             fputcsv($affiliatepress_output, array_values($affiliatepress_columns));
 
             foreach ($affiliatepress_exports_data as $affiliatepress_export_data) {
-                fputcsv($affiliatepress_output, $affiliatepress_export_data);
+                fputcsv($affiliatepress_output, $AffiliatePress->affiliatepress_csv_safe_row($affiliatepress_export_data));
             }
         
             fclose($affiliatepress_output);//phpcs:ignore

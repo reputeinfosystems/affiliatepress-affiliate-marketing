@@ -993,9 +993,9 @@ if (! class_exists('affiliatepress_affiliate_panel') ) {
                 exit();                
             }
 
-            $affiliatepress_old_password        = !empty($_POST['old_password']) ? trim(sanitize_text_field($_POST['old_password'])) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.MissingUnslash
-            $affiliatepress_new_password        = !empty($_POST['new_password']) ? trim(sanitize_text_field($_POST['new_password'])) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.MissingUnslash
-            $affiliatepress_confirm_password    = !empty($_POST['confirm_password']) ? trim(sanitize_text_field($_POST['confirm_password'])) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.MissingUnslash              
+            $affiliatepress_old_password        = !empty($_POST['old_password']) ? wp_unslash($_POST['old_password']) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+            $affiliatepress_new_password        = !empty($_POST['new_password']) ? wp_unslash($_POST['new_password']) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+            $affiliatepress_confirm_password    = !empty($_POST['confirm_password']) ? wp_unslash($_POST['confirm_password']) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
             
             if(empty($affiliatepress_old_password) || empty($affiliatepress_new_password) || empty($affiliatepress_confirm_password)){
                 $response['msg'] = esc_html__('Please enter all required fields.', 'affiliatepress-affiliate-marketing');
@@ -2108,7 +2108,7 @@ if (! class_exists('affiliatepress_affiliate_panel') ) {
 			}            
 
 			$affiliatepress_login_email = !empty($_POST['login_email_address']) ? sanitize_text_field($_POST['login_email_address']) : '';// phpcs:ignore 
-			$affiliatepress_login_pass = !empty($_POST['login_password']) ? sanitize_text_field($_POST['login_password']) : ''; // phpcs:ignore 
+			$affiliatepress_login_pass = !empty($_POST['login_password']) ? wp_unslash($_POST['login_password']) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Reason: a password must not be sanitized
 			$affiliatepress_remember_me = !empty($_POST['is_remember']) ? true : false;
             
 			if(!empty($affiliatepress_login_email) && !empty($affiliatepress_login_pass)){
@@ -2153,7 +2153,6 @@ if (! class_exists('affiliatepress_affiliate_panel') ) {
                     $response['title'] = esc_html__('Success', 'affiliatepress-affiliate-marketing');
                     $response['msg'] = esc_html__('Login Successfully', 'affiliatepress-affiliate-marketing');
                     $affiliatepress_current_logged_in_user = wp_get_current_user();
-                    $response['current_logged_id'] =  $affiliatepress_current_logged_in_user;
                     $response['new_nonce'] = wp_create_nonce('ap_wp_nonce'); 
                     $response['affiliate_id'] = $affiliatepress_affiliate_id; 
                     $affiliatepress_allow_affiliate_registration = $AffiliatePress->affiliatepress_get_settings('allow_affiliate_registration', 'affiliate_settings');

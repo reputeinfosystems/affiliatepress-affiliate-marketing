@@ -42,6 +42,7 @@ if (! class_exists('AffiliatePress') ) {
             register_activation_hook(AFFILIATEPRESS_DIR . '/affiliatepress-affiliate-marketing.php', array( 'AffiliatePress', 'install' ));
             register_activation_hook(AFFILIATEPRESS_DIR . '/affiliatepress-affiliate-marketing.php', array( 'AffiliatePress', 'affiliatepress_check_network_activation' ));
             register_uninstall_hook(AFFILIATEPRESS_DIR . '/affiliatepress-affiliate-marketing.php', array( 'AffiliatePress', 'uninstall' ));
+            register_deactivation_hook(AFFILIATEPRESS_DIR . '/affiliatepress-affiliate-marketing.php', array( 'AffiliatePress', 'affiliatepress_clear_scheduled_events' ));
 
             /* Set Page Capabilities Global */
             $affiliatepress_capabilities_global = array(
@@ -472,6 +473,15 @@ if (! class_exists('AffiliatePress') ) {
                 wp_send_json($response);
                 die();
             }
+            /* Only a user who can open the AffiliatePress screens may pull documentation through this site */
+            if (! current_user_can( 'affiliatepress' ) ) {
+                $response['variant'] = 'error';
+                $response['title']   = esc_html__('Error', 'affiliatepress-affiliate-marketing');
+                $response['msg']     = esc_html__('Sorry, you do not have permission to perform this action.', 'affiliatepress-affiliate-marketing');
+                wp_send_json($response);
+                die();
+            }
+
             $affiliatepress_documentation_content = '';
             if (! empty($_POST['action']) && ! empty($_POST['module']) && ! empty($_POST['page']) && ! empty($_POST['type']) ) {
                 $help_module = sanitize_text_field($_POST['module']); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.MissingUnslash
@@ -520,7 +530,7 @@ if (! class_exists('AffiliatePress') ) {
             }
             // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Reason: output is properly escaped or hardcoded
 
-            echo $affiliatepress_documentation_content; //phpcs:ignore
+            echo wp_kses_post( $affiliatepress_documentation_content );
             exit();
         }
 
@@ -826,7 +836,7 @@ if (! class_exists('AffiliatePress') ) {
         {
             global $affiliatepress_version, $AffiliatePress;
             $affiliatepress_old_version = get_option('affiliatepress_version', true);
-            if (version_compare($affiliatepress_old_version, '3.9', '<') ) {
+            if (version_compare($affiliatepress_old_version, '4.0', '<') ) {
                 $affiliatepress_load_upgrade_file = AFFILIATEPRESS_VIEWS_DIR . '/upgrade_latest_data.php';
                 include $affiliatepress_load_upgrade_file;
                 $AffiliatePress->affiliatepress_send_anonymous_data_cron();
@@ -1440,6 +1450,28 @@ if (! class_exists('AffiliatePress') ) {
 
             }
             return $affiliatepress_customer_id;
+        }
+	
+	
+	/**
+         * Function for make one CSV row safe to open in a spreadsheet
+         *
+         * @param  array $affiliatepress_export_row
+         * @return array
+        */
+        function affiliatepress_csv_safe_row( $affiliatepress_export_row ) {
+
+            if( !is_array( $affiliatepress_export_row ) ){
+                return $affiliatepress_export_row;
+            }
+
+            foreach( $affiliatepress_export_row as $affiliatepress_row_key => $affiliatepress_row_value ){
+                if( is_string( $affiliatepress_row_value ) && '' !== $affiliatepress_row_value && false !== strpos( "=+-@\t\r", substr( $affiliatepress_row_value, 0, 1 ) ) ){
+                    $affiliatepress_export_row[ $affiliatepress_row_key ] = "'" . $affiliatepress_row_value;
+                }
+            }
+
+            return $affiliatepress_export_row;
         }
 
         
@@ -4872,8 +4904,20 @@ if (! class_exists('AffiliatePress') ) {
                 }
             }
             return $affiliatepress_allowed_index;
-		}
+	}
+	
+	
+	/**
+         * Function for remove the scheduled events of this plugin on deactivate
+         *
+         * @return void
+        */
+        public static function affiliatepress_clear_scheduled_events(){
+            wp_clear_scheduled_hook( 'affiliatepress_payout_hourly_event' );
+            wp_clear_scheduled_hook( 'affiliatepress_send_anonymous_data' );
+        }
 
+        	
         /**
          * Uninstall Function
          *
